@@ -1,0 +1,471 @@
+# italian | Italian Game | w | e4 e5 Nf3 Nc6 Bc4 | Open games
+idea: The bishop aims at f7, the one square only the king defends. The modern version is slow: c3 and d3 first, then d4 only when it cannot be answered by d5.
+w: Build with c3 and d3, reroute the knight b1-d2-f1-g3, and keep d4 in reserve.
+b: Match development, then break with ...d5 as soon as the e5 pawn can afford it.
+- Giuoco Pianissimo | Bc5 c3 Nf6 d3 d6 O-O O-O Re1 a6 a4 Ba7 h3 h6 Nbd2 Re8 Nf1 Be6
+- Pianissimo with quick ...d5 | Bc5 c3 Nf6 d3 O-O O-O d5 exd5 Nxd5 a4 a6 Re1 Bg4 Nbd2 Nb6 Bb3
+- Centre attack, Moeller | Bc5 c3 Nf6 d4 exd4 cxd4 Bb4+ Nc3 Nxe4 O-O Bxc3 d5 Bf6 Re1 Ne7 Rxe4 d6
+- Centre attack, solid | Bc5 c3 Nf6 d4 exd4 cxd4 Bb4+ Bd2 Bxd2+ Nbxd2 d5 exd5 Nxd5 Qb3 Nce7 O-O O-O Rfe1 c6
+- Evans Gambit | Bc5 b4 Bxb4 c3 Ba5 d4 exd4 O-O Nge7 cxd4 d5 exd5 Nxd5
+- Hungarian set-up | Be7 d4 d6 O-O Nf6 Nc3 O-O h3
+# twoknights | Two Knights Defense | b | e4 e5 Nf3 Nc6 Bc4 Nf6 | Open games
+idea: Black attacks e4 at once and dares White to play Ng5. If White takes the f7 bait, Black gives a pawn and gets the initiative in return.
+w: Either grab the pawn with Ng5 and defend accurately, or play d3 and keep a small pull.
+b: After Ng5 d5 exd5 play ...Na5 rather than ...Nxd5. Development is worth more than the pawn.
+- Main line, 8.Be2 | Ng5 d5 exd5 Na5 Bb5+ c6 dxc6 bxc6 Be2 h6 Nf3 e4 Ne5 Bd6 d4 exd3 Nxd3 Qc7
+- Modern 8.Bd3 | Ng5 d5 exd5 Na5 Bb5+ c6 dxc6 bxc6 Bd3 Nd5 Nf3 Bd6 O-O Nf4 Re1 Nxd3 cxd3 O-O
+- Quiet 4.d3 | d3 Be7 O-O O-O Re1 d6 a4 Be6 Bxe6 fxe6
+- Open 4.d4 | d4 exd4 O-O Nxe4 Re1 d5 Bxd5 Qxd5 Nc3 Qa5 Nxe4 Be6 Neg5 O-O-O Nxe6 fxe6 Rxe6 Bd6
+- Max Lange with 5.e5 | d4 exd4 e5 d5 Bb5 Ne4 Nxd4 Bd7 Bxc6 bxc6 O-O Bc5
+# ruy | Ruy Lopez | w | e4 e5 Nf3 Nc6 Bb5 | Open games
+idea: White presses the knight that holds e5. Nothing is threatened yet, but the pressure never goes away, and White builds c3 and d4 behind it.
+w: Castle, Re1, c3, h3 and d4. The knight goes b1-d2-f1-g3 toward the kingside.
+b: Gain queenside space with ...a6 and ...b5, then choose how to hold or release e5.
+- Closed, Chigorin | a6 Ba4 Nf6 O-O Be7 Re1 b5 Bb3 d6 c3 O-O h3 Na5 Bc2 c5 d4 Qc7 Nbd2 cxd4 cxd4 Nc6
+- Closed, Breyer | a6 Ba4 Nf6 O-O Be7 Re1 b5 Bb3 d6 c3 O-O h3 Nb8 d4 Nbd7 Nbd2 Bb7 Bc2 Re8 Nf1 Bf8 Ng3 g6
+- Closed, Zaitsev | a6 Ba4 Nf6 O-O Be7 Re1 b5 Bb3 d6 c3 O-O h3 Bb7 d4 Re8 Nbd2 Bf8 a4 h6 Bc2
+- Marshall Attack | a6 Ba4 Nf6 O-O Be7 Re1 b5 Bb3 O-O c3 d5 exd5 Nxd5 Nxe5 Nxe5 Rxe5 c6 d4 Bd6 Re1 Qh4 g3 Qh3
+- Open Spanish | a6 Ba4 Nf6 O-O Nxe4 d4 b5 Bb3 d5 dxe5 Be6 Nbd2 Nc5 c3 d4 Bxe6 Nxe6
+- Exchange | a6 Bxc6 dxc6 O-O f6 d4 exd4 Nxd4 c5 Nb3 Qxd1 Rxd1 Bg4 f3 Be6
+- Classical | Bc5 c3 Nf6 d4 Bb6 O-O O-O
+- Steinitz | d6 d4 Bd7 Nc3 Nf6 O-O exd4 Nxd4 Be7
+# berlin | Berlin Defense | b | e4 e5 Nf3 Nc6 Bb5 Nf6 | Open games
+idea: Black goes for a queenless middlegame. The king loses castling rights but White has no queen to exploit it, and Black keeps the bishop pair.
+w: Use the kingside pawn majority, or avoid the endgame with d3.
+b: Trade queens, tuck the king on e8 or c8, and let the bishops work.
+- Berlin endgame | O-O Nxe4 d4 Nd6 Bxc6 dxc6 dxe5 Nf5 Qxd8+ Kxd8 Nc3 Ke8 h3 h5 Bf4 Be7
+- 5.Re1 | O-O Nxe4 Re1 Nd6 Nxe5 Be7 Bf1 Nxe5 Rxe5 O-O d4 Bf6 Re1 Re8
+- Anti-Berlin 4.d3 | d3 Bc5 Bxc6 dxc6 Nbd2 Be6 O-O Nd7 Nb3 Bb6
+- Anti-Berlin with c3 | d3 Bc5 c3 O-O O-O d6 Nbd2 a6 Bxc6 bxc6
+# scotch | Scotch Game | w | e4 e5 Nf3 Nc6 d4 | Open games
+idea: White opens the centre immediately and accepts simplification in exchange for free piece play and clear plans.
+w: Take on c6 at the right moment and gain space with e5.
+b: Hit the d4 knight at once with ...Nf6 or ...Bc5.
+- Mieses | exd4 Nxd4 Nf6 Nxc6 bxc6 e5 Qe7 Qe2 Nd5 c4 Ba6 b3 g6 g3 Bg7 Bb2 O-O Bg2
+- Classical | exd4 Nxd4 Bc5 Be3 Qf6 c3 Nge7 Bc4 Ne5 Be2 Qg6 O-O d6
+- Classical, 5.Nxc6 | exd4 Nxd4 Bc5 Nxc6 Qf6 Qd2 dxc6 Nc3 Ne7
+- Four Knights | exd4 Nxd4 Nf6 Nc3 Bb4 Nxc6 bxc6 Bd3 d5 exd5 cxd5 O-O O-O Bg5 c6
+- Steinitz pawn grab | exd4 Nxd4 Qh4 Nc3 Bb4 Be2 Qxe4 Nb5 Bxc3+ bxc3 Kd8 O-O
+# fourknights | Four Knights Game | w | e4 e5 Nf3 Nc6 Nc3 Nf6 | Open games
+idea: Perfect symmetry, so the tempo is everything. White chooses between slow pressure with Bb5 and opening the centre with d4.
+w: Pin with Bb5 or open with d4, and try to make the extra move count.
+b: Break the symmetry early, either with ...Nd4 or by copying with ...Bb4.
+- Spanish, symmetrical | Bb5 Bb4 O-O O-O d3 d6 Bg5 Bxc3 bxc3 Qe7 Re1 Nd8 d4 Ne6
+- Rubinstein | Bb5 Nd4 Ba4 Bc5 Nxe5 O-O Nd3 Bb6 e5 Ne8
+- Scotch | d4 exd4 Nxd4 Bb4 Nxc6 bxc6 Bd3 d5 exd5 cxd5 O-O O-O Bg5 c6
+- Italian fork trick | Bc4 Nxe4 Nxe4 d5 Bd3 dxe4 Bxe4 Bd6
+- Glek | g3 d5 exd5 Nxd5 Bg2 Nxc3 bxc3 Bc5 O-O O-O
+# petrov | Petrov Defense | b | e4 e5 Nf3 Nf6 | Open games
+idea: Instead of defending e5, Black attacks e4. The result is an open e-file and a symmetrical structure where Black is solid and White has a slight lead in development.
+w: Use the extra tempo: quick castling, Re1, c4 to challenge a knight on e4.
+b: Never take on e4 before ...d6 has chased the knight. Then support Ne4 with ...d5.
+- Main line | Nxe5 d6 Nf3 Nxe4 d4 d5 Bd3 Nc6 O-O Be7 c4 Nb4 Be2 O-O Nc3 Bf5
+- Main line, ...Bd6 | Nxe5 d6 Nf3 Nxe4 d4 d5 Bd3 Bd6 O-O O-O c4 c6
+- Nimzowitsch 5.Nc3 | Nxe5 d6 Nf3 Nxe4 Nc3 Nxc3 dxc3 Be7 Be3 Nc6 Qd2 Be6 O-O-O Qd7
+- Steinitz 3.d4 | d4 Nxe4 Bd3 d5 Nxe5 Nd7 Nxd7 Bxd7 O-O Bd6
+- Queen swap 5.Qe2 | Nxe5 d6 Nf3 Nxe4 Qe2 Qe7 d3 Nf6 Bg5 Nbd7
+# philidor | Philidor Defense | b | e4 e5 Nf3 d6 | Open games
+idea: Black holds e5 with a pawn, accepts less space and waits. It is compact and hard to break, but passive if handled without a plan.
+w: Keep the space with d4, and do not close the centre without a reason.
+b: Set up ...Nd7, ...Be7, ...O-O and ...c6, then expand on the queenside.
+- Hanham via 3...Nf6 | d4 Nf6 Nc3 Nbd7 Bc4 Be7 O-O O-O Re1 c6 a4 b6
+- Exchange, Antoshin | d4 exd4 Nxd4 Nf6 Nc3 Be7 Bf4 O-O Qd2 Nc6 O-O-O
+- Larsen fianchetto | d4 exd4 Nxd4 g6 Nc3 Bg7 Be3 Nf6 Qd2 O-O O-O-O Nc6
+# vienna | Vienna Game | w | e4 e5 Nc3 | Open games
+idea: White delays Nf3 to keep the f-pawn free. It is a King's Gambit with better preparation.
+w: Play f4 when the centre can support it. Against ...Nc6 consider Bc4 first.
+b: Answer f4 with ...d5. Taking on f4 after ...Nf6 lets White push e5.
+- Vienna Gambit | Nf6 f4 d5 fxe5 Nxe4 Nf3 Be7 d4 O-O Bd3 f5 exf6 Bxf6 O-O Nc6
+- !Trap: why not to take on f4 | Nf6 f4 exf4 e5 Ng8 Nf3 d6 d4 dxe5 Qe2
+- Mieses 3.g3 | Nf6 g3 d5 exd5 Nxd5 Bg2 Nxc3 bxc3 Bd6 Nf3 O-O O-O
+- Bishop line | Nf6 Bc4 Nc6 d3 Na5 Nge2 Nxc4 dxc4 Bc5
+- Frankenstein-Dracula | Nf6 Bc4 Nxe4 Qh5 Nd6 Bb3 Nc6 Nb5 g6 Qf3 f5 Qd5 Qe7 Nxc7+ Kd8 Nxa8 b6
+# kingsgambit | King's Gambit | w | e4 e5 f4 | Open games
+idea: White gives a pawn to remove e5 and open the f-file. Objectively it costs White the opening edge, but the positions are sharp and Black must know what to do.
+w: Take the centre with d4, castle fast and attack along the f-file.
+b: Either hold f4 with ...g5, or return the pawn with ...d5 for easy play.
+- Kieseritzky | exf4 Nf3 g5 h4 g4 Ne5 Nf6 Bc4 d5 exd5 Bd6 d4 Nh5 O-O Qxh4
+- Modern 3...d5 | exf4 Nf3 d5 exd5 Nf6 Bc4 Nxd5 O-O Be7 Bxd5 Qxd5 Nc3 Qd8 d4 O-O Bxf4
+- Fischer 3...d6 | exf4 Nf3 d6 d4 g5 h4 g4 Ng1 Bh6 Nc3 c6
+- Bishop's Gambit | exf4 Bc4 Nf6 Nc3 c6 d4 d5 exd5 cxd5 Bb3 Bd6
+- Declined | Bc5 Nf3 d6 Nc3 Nf6 Bc4 Nc6 d3 a6
+- Falkbeer | d5 exd5 exf4 Nf3 Nf6 Bc4 Nxd5 O-O Be7
+# najdorf | Sicilian Najdorf | b | e4 c5 Nf3 d6 d4 cxd4 Nxd4 Nf6 Nc3 a6 | Sicilian
+idea: The small move ...a6 takes b5 away from White's pieces and prepares both ...e5 and ...b5. Black keeps every central option open, at the price of development.
+w: Castle long and storm with g4-g5, or play positionally for the d5 square.
+b: Take space with ...e5 or ...e6, counterattack on the c-file and with ...b5.
+- English Attack, 6...e5 | Be3 e5 Nb3 Be6 f3 Be7 Qd2 O-O O-O-O Nbd7 g4 b5 g5 b4 Ne2 Ne8 f4 a5
+- English Attack, 6...e6 | Be3 e6 f3 b5 Qd2 Nbd7 g4 h6 O-O-O Bb7 h4 b4
+- 6.Bg5 main line | Bg5 e6 f4 Be7 Qf3 Qc7 O-O-O Nbd7 g4 b5 Bxf6 Nxf6 g5 Nd7 f5
+- Poisoned Pawn | Bg5 e6 f4 Qb6 Qd2 Qxb2 Rb1 Qa3 e5 h6 Bh4 dxe5 fxe5 Nfd7 Ne4 Qxa2
+- Opocensky 6.Be2 | Be2 e5 Nb3 Be7 O-O O-O Be3 Be6 Nd5 Nbd7 Qd3
+- Fischer-Sozin 6.Bc4 | Bc4 e6 Bb3 b5 O-O Be7 Qf3 Qc7 Qg3 O-O Bh6 Ne8
+- Adams 6.h3 | h3 e5 Nde2 h5 g3 Be7 Bg2 b5 Nd5 Nbd7
+- 6.f4 | f4 e5 Nf3 Nbd7 a4 Be7 Bd3 O-O O-O
+# dragon | Sicilian Dragon | b | e4 c5 Nf3 d6 d4 cxd4 Nxd4 Nf6 Nc3 g6 | Sicilian
+idea: The bishop on g7 looks through the centre at b2. With opposite-side castling, both players simply race to the enemy king.
+w: Be3, f3, Qd2, castle long, trade the g7 bishop with Bh6 and open the h-file.
+b: Use the half-open c-file. The exchange sacrifice ...Rxc3 is a standard tool, not a surprise.
+- Yugoslav, 9.Bc4 | Be3 Bg7 f3 O-O Qd2 Nc6 Bc4 Bd7 O-O-O Rc8 Bb3 Ne5 h4 h5 Bg5 Rc5 Kb1 b5
+- Yugoslav, 9.O-O-O d5 | Be3 Bg7 f3 O-O Qd2 Nc6 O-O-O d5 exd5 Nxd5 Nxc6 bxc6 Bd4 Bxd4 Qxd4 Qb6
+- Classical 6.Be2 | Be2 Bg7 O-O O-O Be3 Nc6 Nb3 Be6 f4 Qc8
+- Levenfish | f4 Nc6 Nxc6 bxc6 e5 Nd7 exd6 exd6
+# accdragon | Accelerated Dragon | b | e4 c5 Nf3 Nc6 d4 cxd4 Nxd4 g6 | Sicilian
+idea: Black skips ...d6 to keep ...d5 in one move. The cost is that White can clamp the centre with c4.
+w: Choose the Maroczy Bind with c4, or play Bc4 to stop ...d5.
+b: Trade a pair of knights against the bind and play for ...b5 or ...f5.
+- Maroczy Bind | c4 Bg7 Be3 Nf6 Nc3 O-O Be2 d6 O-O Bd7 Qd2 Nxd4 Bxd4 Bc6 f3 a5
+- Gurgenidze | c4 Nf6 Nc3 d6 Be2 Nxd4 Qxd4 Bg7 Be3 O-O Qd2 Be6
+- Main line with Bc4 | Nc3 Bg7 Be3 Nf6 Bc4 O-O Bb3 d6 f3 Bd7 Qd2
+- The ...d5 punishment | Nc3 Bg7 Be3 Nf6 Be2 O-O O-O d5 exd5 Nb4
+# sveshnikov | Sicilian Sveshnikov | b | e4 c5 Nf3 Nc6 d4 cxd4 Nxd4 Nf6 Nc3 e5 | Sicilian
+idea: Black gives up the d5 square forever and gets activity, the bishop pair and an f-pawn break. A static defect paid for with dynamics.
+w: Occupy d5 with a piece and keep it there.
+b: Push ...f5, use the bishops, and never drift into a quiet position.
+- Main line 9.Bxf6 | Ndb5 d6 Bg5 a6 Na3 b5 Bxf6 gxf6 Nd5 f5 Bd3 Be6 O-O Bxd5 exd5 Ne7
+- Positional 9.Nd5 | Ndb5 d6 Bg5 a6 Na3 b5 Nd5 Be7 Bxf6 Bxf6 c3 O-O Nc2 Bg5 a4 bxa4 Rxa4 a5 Bc4
+- 7.Nd5 | Ndb5 d6 Nd5 Nxd5 exd5 Nb8 c4 Be7 Be2 a6 Nc3 O-O O-O f5
+# taimanov | Sicilian Taimanov and Kan | b | e4 c5 Nf3 e6 d4 cxd4 Nxd4 | Sicilian
+idea: A flexible Sicilian. Black delays ...d6 so the king's bishop can still go to b4 or c5.
+w: Develop fast, or clamp with c4 when Black plays ...a6 early.
+b: Queen to c7, pressure c3 and e4, keep the central pawns undecided.
+- Taimanov, English Attack | Nc6 Nc3 Qc7 Be3 a6 Qd2 Nf6 O-O-O Bb4 f3 Ne5 Nb3 b5
+- Taimanov classical | Nc6 Nc3 Qc7 Be2 a6 O-O Nf6 Be3 Bb4 Na4 Be7 Nxc6 bxc6 Nb6 Rb8 Nxc8 Qxc8
+- Kan, 5.Bd3 | a6 Bd3 Bc5 Nb3 Ba7 O-O Ne7 Qe2 Nbc6
+- Kan, 5.Nc3 | a6 Nc3 Qc7 Bd3 Nf6 O-O Bc5 Nb3 Be7 f4 d6
+- Kan, Maroczy | a6 c4 Nf6 Nc3 Bb4 Qd3 Nc6 Nxc6 dxc6 Qxd8+ Kxd8
+# scheveningen | Sicilian Scheveningen and Classical | b | e4 c5 Nf3 d6 d4 cxd4 Nxd4 Nf6 Nc3 | Sicilian
+idea: Two modest central pawns on d6 and e6 control everything that matters. Black is cramped, but White has no targets.
+w: The Keres Attack with g4 is the critical test. Against the Classical, pin with Bg5.
+b: Hold the small centre, then hit back with ...d5 or on the c-file.
+- Keres Attack | e6 g4 h6 h4 Nc6 Rg1 h5 gxh5 Nxh5 Bg5 Nf6
+- Scheveningen main line | e6 Be2 Be7 O-O O-O f4 Nc6 Be3 a6 a4 Qc7 Kh1 Re8 Bf3
+- Richter-Rauzer | Nc6 Bg5 e6 Qd2 a6 O-O-O Bd7 f4 b5 Bxf6 gxf6 Kb1 Qb6
+- Classical Sozin | Nc6 Bc4 e6 Be3 a6 Qe2 Qc7 O-O-O Be7 Bb3 O-O
+# antisicilian | Anti-Sicilians | w | e4 c5 | Sicilian
+idea: White declines the Open Sicilian and picks the battlefield. Less theory, smaller objective edge, but Black has to know every one of them.
+w: Pick one system and learn its structure: Alapin for the centre, Rossolimo for the knight trade, Closed for a kingside attack.
+b: Meet each with a central strike. Passive play is what these lines hope for.
+- Alapin 2...Nf6 | c3 Nf6 e5 Nd5 d4 cxd4 Nf3 Nc6 cxd4 d6 Bc4 Nb6 Bb5 dxe5 Nxe5 Bd7
+- Alapin 2...d5 | c3 d5 exd5 Qxd5 d4 Nf6 Nf3 e6 Bd3 Nc6 O-O cxd4 cxd4 Be7 Nc3 Qd6
+- Rossolimo | Nf3 Nc6 Bb5 g6 Bxc6 dxc6 d3 Bg7 h3 Nf6 Nc3 O-O Be3 b6 Qd2
+- Rossolimo 3...e6 | Nf3 Nc6 Bb5 e6 O-O Nge7 Re1 a6 Bf1 d5 exd5 Nxd5 d4
+- Moscow | Nf3 d6 Bb5+ Bd7 Bxd7+ Qxd7 c4 Nc6 Nc3 g6 d4 cxd4 Nxd4 Bg7 Be3 Nf6
+- Closed | Nc3 Nc6 g3 g6 Bg2 Bg7 d3 d6 Be3 e5 Qd2 Nge7
+- Grand Prix | Nc3 Nc6 f4 g6 Nf3 Bg7 Bb5 Nd4 O-O Nxb5 Nxb5 d5
+- Smith-Morra | d4 cxd4 c3 dxc3 Nxc3 Nc6 Nf3 d6 Bc4 e6 O-O Nf6 Qe2 Be7 Rd1 e5
+- Smith-Morra declined | d4 cxd4 c3 Nf6 e5 Nd5 Nf3 Nc6 cxd4 d6
+# french | French Defense | b | e4 e6 | Semi-open games
+idea: Black builds a chain on e6 and d5, lets White take space, then attacks the base of White's chain with ...c5. The light-squared bishop is the price.
+w: Keep the space, defend d4, and attack where the chain points: the kingside.
+b: Hit d4 with ...c5, ...Nc6, ...Qb6, and later break the head with ...f6.
+- Advance | d4 d5 e5 c5 c3 Nc6 Nf3 Qb6 a3 c4 Nbd2 Na5
+- Advance, 6.Be2 | d4 d5 e5 c5 c3 Nc6 Nf3 Qb6 Be2 cxd4 cxd4 Nh6 Nc3 Nf5 Na4 Qa5+
+- Winawer, Poisoned Pawn | d4 d5 Nc3 Bb4 e5 c5 a3 Bxc3+ bxc3 Ne7 Qg4 Qc7 Qxg7 Rg8 Qxh7 cxd4 Ne2 Nbc6 f4 dxc3
+- Winawer, positional | d4 d5 Nc3 Bb4 e5 c5 a3 Bxc3+ bxc3 Ne7 Nf3 Nbc6 Bd3 Qa5 O-O c4
+- Classical, Steinitz | d4 d5 Nc3 Nf6 e5 Nfd7 f4 c5 Nf3 Nc6 Be3 cxd4 Nxd4 Bc5 Qd2 O-O O-O-O a6
+- Classical, 4.Bg5 | d4 d5 Nc3 Nf6 Bg5 Be7 e5 Nfd7 Bxe7 Qxe7 f4 a6 Nf3 c5
+- MacCutcheon | d4 d5 Nc3 Nf6 Bg5 Bb4 e5 h6 Bd2 Bxc3 bxc3 Ne4 Qg4 g6
+- Tarrasch 3...c5 | d4 d5 Nd2 c5 exd5 Qxd5 Ngf3 cxd4 Bc4 Qd6 O-O Nf6 Nb3 Nc6 Nbxd4 Nxd4 Nxd4 a6
+- Tarrasch 3...Nf6 | d4 d5 Nd2 Nf6 e5 Nfd7 Bd3 c5 c3 Nc6 Ne2 cxd4 cxd4 f6 exf6 Nxf6
+- Rubinstein | d4 d5 Nc3 dxe4 Nxe4 Nd7 Nf3 Ngf6 Nxf6+ Nxf6 Bd3 c5
+- Exchange | d4 d5 exd5 exd5 Nf3 Nf6 Bd3 Bd6 O-O O-O Bg5 Bg4
+- King's Indian Attack | d3 d5 Nd2 Nf6 Ngf3 c5 g3 Nc6 Bg2 Be7 O-O O-O Re1 b5
+# carokann | Caro-Kann Defense | b | e4 c6 | Semi-open games
+idea: The same ...d5 strike as the French, but prepared by the c-pawn, so the light-squared bishop gets out before the door closes.
+w: The Advance is the most testing: take space and harass the f5 bishop.
+b: Get the bishop out, play ...e6, then undermine with ...c5. Your structure is healthy, so endgames suit you.
+- Classical | d4 d5 Nc3 dxe4 Nxe4 Bf5 Ng3 Bg6 h4 h6 Nf3 Nd7 h5 Bh7 Bd3 Bxd3 Qxd3 e6 Bd2 Ngf6 O-O-O Be7
+- Advance, Short | d4 d5 e5 Bf5 Nf3 e6 Be2 Nd7 O-O Ne7 Nbd2 h6 Nb3 g5
+- Advance, 3...c5 | d4 d5 e5 c5 dxc5 e6 Be3 Nh6 Nf3 Nf5 Bd4 Nd7
+- Advance, 4.Nc3 | d4 d5 e5 Bf5 Nc3 e6 g4 Bg6 Nge2 c5 h4 h5 Nf4 Bh7
+- Panov Attack | d4 d5 exd5 cxd5 c4 Nf6 Nc3 e6 Nf3 Bb4 cxd5 Nxd5 Bd2 Nc6 Bd3 O-O
+- Panov, 5...Nc6 | d4 d5 exd5 cxd5 c4 Nf6 Nc3 Nc6 Bg5 e6 Nf3 Be7 c5 h6 Bf4 O-O
+- Exchange | d4 d5 exd5 cxd5 Bd3 Nc6 c3 Nf6 Bf4 Bg4 Qb3 Qd7 Nd2 e6
+- 4...Nd7 | d4 d5 Nc3 dxe4 Nxe4 Nd7 Ng5 Ngf6 Bd3 e6 N1f3 Bd6 Qe2 h6 Ne4 Nxe4 Qxe4
+- 4...Nf6 5.Nxf6+ exf6 | d4 d5 Nc3 dxe4 Nxe4 Nf6 Nxf6+ exf6 c3 Bd6 Bd3 O-O Qc2 Re8+ Ne2 h5
+- Two Knights | Nc3 d5 Nf3 Bg4 h3 Bxf3 Qxf3 e6 d4 Nf6 Bd3 dxe4 Nxe4 Qxd4 Be3
+- Fantasy | d4 d5 f3 dxe4 fxe4 e5 Nf3 Bg4 Bc4 Nd7 c3
+# scandi | Scandinavian Defense | b | e4 d5 | Semi-open games
+idea: Black resolves the centre on move one. The queen comes out early and loses a tempo, but Black gets a simple, repeatable set-up.
+w: Gain time on the queen and take the centre with d4.
+b: Aim for ...c6, ...Bf5 and ...e6. The queen retreats along a5-d8 when needed.
+- 3...Qa5 | exd5 Qxd5 Nc3 Qa5 d4 Nf6 Nf3 c6 Bc4 Bf5 Bd2 e6 Nd5 Qd8 Nxf6+ Qxf6
+- 3...Qd6 | exd5 Qxd5 Nc3 Qd6 d4 Nf6 Nf3 c6 g3 Bg4 Bg2 e6 O-O
+- Modern 2...Nf6 | exd5 Nf6 d4 Nxd5 c4 Nb6 Nf3 g6 Nc3 Bg7 h3 O-O Be3 Nc6
+- Modern, 3.c4 | exd5 Nf6 c4 c6 d4 cxd5 Nc3 Nc6
+# pirc | Pirc Defense | b | e4 d6 d4 Nf6 Nc3 g6 | Semi-open games
+idea: Black hands over the centre and then treats it as a target. The timing of the counterstrike decides everything.
+w: The Austrian Attack with f4 claims everything. Quieter lines keep a safe space edge.
+b: Castle, then hit with ...c5 or ...e5 before White is fully set.
+- Austrian Attack | f4 Bg7 Nf3 O-O Bd3 Nc6 O-O Bg4 e5 dxe5 dxe5 Nd5
+- Austrian, 5...c5 | f4 Bg7 Nf3 c5 Bb5+ Bd7 e5 Ng4 e6 fxe6 Ng5 Bxb5 Nxe6 Bxd4 Nxb5
+- Classical | Nf3 Bg7 Be2 O-O O-O Bg4 Be3 Nc6 Qd2 e5 d5 Ne7
+- 150 Attack | Be3 c6 Qd2 b5 Bd3 Nbd7 Nf3 Bg7
+# modern | Modern Defense | b | e4 g6 | Semi-open games
+idea: The fianchetto comes first and the knight waits, so White does not know yet what to attack.
+w: Build a broad centre and develop without rushing.
+b: Choose a break by what White commits to: ...c5, ...e5, or ...a6 with ...b5.
+- Tiger's Modern | d4 Bg7 Nc3 d6 Be3 a6 Qd2 b5 f3 Nd7 h4 h5
+- With ...c6 | d4 Bg7 Nc3 d6 f4 c6 Nf3 Bg4 Be3 Qb6 Qd2 Bxf3 gxf3
+- Averbakh | d4 Bg7 c4 d6 Nc3 Nc6 Be3 e5 d5 Nce7
+# alekhine | Alekhine Defense | b | e4 Nf6 | Semi-open games
+idea: Black provokes the pawns to come forward, then argues that they are overextended. A bet that space can be a liability.
+w: Accept the space but support it. The Modern line with Nf3 is the healthy choice.
+b: Attack the pawn centre with ...d6, ...Bg4 and piece pressure on d4.
+- Modern, 4...Bg4 | e5 Nd5 d4 d6 Nf3 Bg4 Be2 e6 O-O Be7 c4 Nb6 Nc3 O-O Be3 d5 c5 Bxf3
+- Modern, 4...dxe5 | e5 Nd5 d4 d6 Nf3 dxe5 Nxe5 c6 Be2 Bf5 O-O Nd7 Nf3 e6
+- Four Pawns | e5 Nd5 d4 d6 c4 Nb6 f4 dxe5 fxe5 Nc6 Be3 Bf5 Nc3 e6 Nf3 Be7 d5
+- Exchange | e5 Nd5 d4 d6 c4 Nb6 exd6 cxd6 Nc3 g6 Be3 Bg7 Rc1 O-O b3
+# qgd | Queen's Gambit Declined | b | d4 d5 c4 e6 | Queen's Gambit
+idea: Black keeps a pawn on d5 at any cost. The c8 bishop suffers for it, and solving that bishop is the whole strategic story.
+w: Pressure d5, then choose the Exchange with a minority attack or keep the tension.
+b: Castle, free yourself with ...c5 or ...dxc4 and find a square for the c8 bishop.
+- Tartakower | Nc3 Nf6 Bg5 Be7 e3 O-O Nf3 h6 Bh4 b6 cxd5 Nxd5 Bxe7 Qxe7 Nxd5 exd5 Rc1 Be6
+- Lasker | Nc3 Nf6 Bg5 Be7 e3 O-O Nf3 h6 Bh4 Ne4 Bxe7 Qxe7 Rc1 c6 Bd3 Nxc3 Rxc3 dxc4 Bxc4 Nd7
+- Orthodox | Nc3 Nf6 Bg5 Be7 e3 O-O Nf3 Nbd7 Rc1 c6 Bd3 dxc4 Bxc4 Nd5 Bxe7 Qxe7 O-O Nxc3 Rxc3 e5
+- Exchange, Carlsbad | Nc3 Nf6 cxd5 exd5 Bg5 Be7 e3 c6 Bd3 Nbd7 Qc2 O-O Nge2 Re8 O-O Nf8 f3
+- 5.Bf4 | Nc3 Nf6 Nf3 Be7 Bf4 O-O e3 c5 dxc5 Bxc5 Qc2 Nc6 a3 Qa5
+- Cambridge Springs | Nc3 Nf6 Bg5 Nbd7 e3 c6 Nf3 Qa5 Nd2 Bb4 Qc2 O-O Be2
+- Ragozin | Nc3 Nf6 Nf3 Bb4 cxd5 exd5 Bg5 h6 Bh4 c5 dxc5
+- Vienna | Nc3 Nf6 Nf3 dxc4 e4 Bb4 Bg5 c5 Bxc4 cxd4 Nxd4 Bxc3+ bxc3 Qa5
+- !Trap: Elephant Trap | Nc3 Nf6 Bg5 Nbd7 cxd5 exd5 Nxd5 Nxd5 Bxd8 Bb4+ Qd2 Bxd2+ Kxd2 Kxd8
+# tarrasch | Tarrasch Defense | b | d4 d5 c4 e6 Nc3 c5 | Queen's Gambit
+idea: Black accepts an isolated d-pawn on principle: free pieces now, a possible weakness later. A direct test of static against dynamic value.
+w: Fianchetto, blockade d4, trade pieces.
+b: Keep pieces on, use e4 and c4, and push ...d4 if it is ever allowed.
+- Main line | cxd5 exd5 Nf3 Nc6 g3 Nf6 Bg2 Be7 O-O O-O Bg5 cxd4 Nxd4 h6 Be3 Re8 Rc1
+- 9.dxc5 | cxd5 exd5 Nf3 Nc6 g3 Nf6 Bg2 Be7 O-O O-O dxc5 Bxc5 Bg5 d4 Bxf6 Qxf6 Nd5 Qd8
+- Semi-Tarrasch | cxd5 exd5 Nf3 Nc6 dxc5 d4 Na4 Bxc5 Nxc5 Qa5+
+# qga | Queen's Gambit Accepted | b | d4 d5 c4 dxc4 | Queen's Gambit
+idea: Black gives up the centre to develop freely. The pawn is not meant to be kept: it buys time while White recovers it.
+w: Recover the pawn with tempo and use the central majority, often through an isolated d-pawn.
+b: Hit back with ...c5 or ...e5 at once. Do not cling to c4.
+- Classical | Nf3 Nf6 e3 e6 Bxc4 c5 O-O a6 dxc5 Qxd1 Rxd1 Bxc5
+- Classical, 7.Bb3 | Nf3 Nf6 e3 e6 Bxc4 c5 O-O a6 Bb3 Nc6 Nc3 b5
+- Central 3.e4 e5 | e4 e5 Nf3 exd4 Bxc4 Nc6 O-O Be6 Bxe6 fxe6 Qb3 Qd7
+- Central 3.e4 Nf6 | e4 Nf6 e5 Nd5 Bxc4 Nb6 Bd3 Nc6 Ne2 Bg4
+- Quick 3.e3 e5 | e3 e5 Bxc4 exd4 exd4 Nf6 Nf3 Be7 O-O O-O
+- !Trap: the greedy ...b5 | e3 b5 a4 c6 axb5 cxb5 Qf3 Nc6 Qxc6+ Bd7
+# slav | Slav Defense | b | d4 d5 c4 c6 | Queen's Gambit
+idea: Support d5 with the c-pawn, so the c8 bishop keeps its diagonal. Black also threatens to take on c4 and hold it with ...b5.
+w: Recover c4 with a4 and use the extra central space.
+b: Develop the bishop to f5 or g4 before ...e6.
+- Main line, Dutch | Nf3 Nf6 Nc3 dxc4 a4 Bf5 e3 e6 Bxc4 Bb4 O-O O-O Qe2 Nbd7 e4 Bg6
+- Krause 6.Ne5 | Nf3 Nf6 Nc3 dxc4 a4 Bf5 Ne5 Nbd7 Nxc4 Qc7 g3 e5 dxe5 Nxe5 Bf4 Nfd7 Bg2
+- Quiet 4.e3 | Nf3 Nf6 e3 Bf5 Nc3 e6 Nh4 Bg6 Nxg6 hxg6
+- Chebanenko | Nf3 Nf6 Nc3 a6 e3 b5 b3 Bg4
+- Exchange | cxd5 cxd5 Nc3 Nf6 Bf4 Nc6 e3 Bf5 Nf3 e6 Bb5 Nd7
+# semislav | Semi-Slav Defense | b | d4 d5 c4 c6 Nf3 Nf6 Nc3 e6 | Queen's Gambit
+idea: Black builds a triangle on c6, d5 and e6 and keeps the threat of ...dxc4 with ...b5. Solid in shape, violent in content.
+w: Decide early: the sharp Bg5 or the calmer e3.
+b: Wait for Bd3, take on c4 with tempo, expand with ...b5 and break with ...c5.
+- Meran | e3 Nbd7 Bd3 dxc4 Bxc4 b5 Bd3 a6 e4 c5 e5 cxd4 Nxb5 axb5 exf6 gxf6
+- Meran, 8...Bb7 | e3 Nbd7 Bd3 dxc4 Bxc4 b5 Bd3 Bb7 O-O a6 e4 c5 d5 Qc7 dxe6 fxe6
+- Anti-Meran 6.Qc2 | e3 Nbd7 Qc2 Bd6 Bd3 O-O O-O dxc4 Bxc4 b5 Be2 Bb7
+- Botvinnik | Bg5 dxc4 e4 b5 e5 h6 Bh4 g5 Nxg5 hxg5 Bxg5 Nbd7 exf6 Bb7 g3 c5 d5 Qb6
+- Moscow | Bg5 h6 Bxf6 Qxf6 e3 Nd7 Bd3 dxc4 Bxc4 g6 O-O Bg7
+- Anti-Moscow | Bg5 h6 Bh4 dxc4 e4 g5 Bg3 b5 Be2 Bb7 O-O Nbd7
+# albin | Albin Countergambit | b | d4 d5 c4 e5 | Queen's Gambit
+idea: Black sacrifices a pawn for a wedge on d4 that cramps White. Not fully sound, but it punishes careless moves at once.
+w: Fianchetto, develop, return the pawn if needed. Never play e3 early.
+b: Queen to e7 or d7, castle long, attack.
+- Main line | dxe5 d4 Nf3 Nc6 g3 Nge7 Bg2 Ng6 O-O Ngxe5 Nxe5 Nxe5
+- !Trap: Lasker Trap | dxe5 d4 e3 Bb4+ Bd2 dxe3 Bxb4 exf2+ Ke2 fxg1=N+ Rxg1 Bg4+
+- 5.a3 | dxe5 d4 Nf3 Nc6 a3 Nge7 b4 Ng6 Bb2 a5 b5 Ncxe5 Nxe5 Nxe5
+# nimzo | Nimzo-Indian Defense | b | d4 Nf6 c4 e6 Nc3 Bb4 | Indian defences
+idea: Black fights for e4 with pieces instead of pawns. The pin costs the bishop pair and usually buys doubled c-pawns or a lead in development.
+w: Get the bishop pair and open the position slowly.
+b: Decide which colour your pawns live on, and fix the c4 pawn as a target.
+- Rubinstein main line | e3 O-O Bd3 d5 Nf3 c5 O-O Nc6 a3 Bxc3 bxc3 dxc4 Bxc4 Qc7
+- Rubinstein, Hubner | e3 c5 Bd3 Nc6 Nf3 Bxc3+ bxc3 d6 e4 e5 d5 Ne7
+- Classical 4.Qc2 O-O | Qc2 O-O a3 Bxc3+ Qxc3 d5 Nf3 dxc4 Qxc4 b6 Bg5 Ba6 Qa4
+- Classical 4.Qc2 d5 | Qc2 d5 cxd5 exd5 Bg5 h6 Bh4 c5 dxc5 g5 Bg3 Ne4
+- Samisch | a3 Bxc3+ bxc3 c5 e3 Nc6 Bd3 O-O Ne2 b6 e4 Ne8
+- 4.f3 | f3 d5 a3 Bxc3+ bxc3 c5 cxd5 Nxd5 dxc5 Qa5 e4 Ne7
+- Leningrad | Bg5 h6 Bh4 c5 d5 d6 e3 Bxc3+ bxc3 e5
+# queensindian | Queen's Indian Defense | b | d4 Nf6 c4 e6 Nf3 b6 | Indian defences
+idea: Control e4 from a distance with the bishop on b7 or annoy c4 from a6. Quiet, but with a clear logic: no e4 for free.
+w: Fianchetto against the b7 bishop, or play a3 to stop ...Bb4 and push d5.
+b: Trade light pieces, control e4, then break with ...c5 or ...d5.
+- 4.g3 Ba6 | g3 Ba6 b3 Bb4+ Bd2 Be7 Bg2 c6 Bc3 d5 Ne5 Nfd7 Nxd7 Nxd7 Nd2 O-O
+- 4.g3 Bb7 | g3 Bb7 Bg2 Be7 O-O O-O Nc3 Ne4 Qc2 Nxc3 Qxc3 c5
+- Petrosian | a3 Bb7 Nc3 d5 cxd5 Nxd5 Qc2 Nxc3 bxc3 Be7 e4 O-O Bd3 c5
+- 4.e3 | e3 Bb7 Bd3 d5 O-O Be7 Nc3 O-O b3 c5 Bb2
+# bogo | Bogo-Indian Defense | b | d4 Nf6 c4 e6 Nf3 Bb4+ | Indian defences
+idea: A check that simplifies. Black trades a bishop or gains a tempo, then plays a compact ...d6 and ...e5 structure.
+w: Keep a small space edge, often with the bishop pair after Nbd2.
+b: Put the central pawns on dark squares after the dark-squared bishops leave.
+- Nimzowitsch 4...Qe7 | Bd2 Qe7 g3 Nc6 Bg2 Bxd2+ Nbxd2 d6 O-O a5 e4 e5 d5 Nb8
+- 4.Nbd2 | Nbd2 O-O a3 Bxd2+ Bxd2 b6 Bg5 Bb7 e3 d6
+- 4...a5 | Bd2 a5 g3 d5 Bg2 dxc4 Qc2 Nc6 Qxc4 Qd5
+# kid | King's Indian Defense | b | d4 Nf6 c4 g6 Nc3 Bg7 | Indian defences
+idea: Let White have the centre, close it with ...e5, then attack the king while White breaks through on the other wing. Two races on opposite sides.
+w: Push c5 and enter on the c-file before the kingside collapses.
+b: Knights back, ...f5, ...f4, ...g5. The attack must arrive on time.
+- Mar del Plata | e4 d6 Nf3 O-O Be2 e5 O-O Nc6 d5 Ne7 Ne1 Nd7 Nd3 f5 Bd2 Nf6 f3 f4 c5 g5
+- Bayonet | e4 d6 Nf3 O-O Be2 e5 O-O Nc6 d5 Ne7 b4 Nh5 Re1 f5 Ng5 Nf6 f3
+- Samisch | e4 d6 f3 O-O Be3 c5 Nge2 Nc6 d5 Ne5 Ng3 h5 Be2 h4 Nf1 e6
+- Fianchetto | Nf3 d6 g3 O-O Bg2 Nbd7 O-O e5 e4 c6 h3 Qb6
+- Four Pawns | e4 d6 f4 O-O Nf3 c5 d5 e6 Be2 exd5 cxd5 Bg4 O-O Nbd7
+- Averbakh | e4 d6 Be2 O-O Bg5 c5 d5 e6 Qd2 exd5 exd5 Re8 Nf3 Bg4
+- Exchange | e4 d6 Nf3 O-O Be2 e5 dxe5 dxe5 Qxd8 Rxd8 Bg5 Re8 Nd5 Nxd5 cxd5 c6
+- Makogonov | e4 d6 h3 O-O Bg5 c5 d5 e6 Bd3 exd5 cxd5
+# grunfeld | Grunfeld Defense | b | d4 Nf6 c4 g6 Nc3 d5 | Indian defences
+idea: Black invites a full pawn centre and then bombards d4 with every piece: ...Bg7, ...c5, ...Nc6, ...Bg4. The centre is either a triumph or a target.
+w: Support d4, use the passed d-pawn, attack when Black goes hunting.
+b: Pressure d4 without pause. If the pressure stops, the centre rolls.
+- Exchange, 7.Bc4 | cxd5 Nxd5 e4 Nxc3 bxc3 Bg7 Bc4 c5 Ne2 Nc6 Be3 O-O O-O Bg4 f3 Na5 Bd3 cxd4 cxd4 Be6
+- Exchange, 7.Nf3 | cxd5 Nxd5 e4 Nxc3 bxc3 Bg7 Nf3 c5 Rb1 O-O Be2 cxd4 cxd4 Qa5+ Bd2 Qxa2 O-O Bg4
+- Exchange, 7.Be3 | cxd5 Nxd5 e4 Nxc3 bxc3 Bg7 Be3 c5 Qd2 Qa5 Nf3 O-O Rc1 Rd8
+- Russian System | Nf3 Bg7 Qb3 dxc4 Qxc4 O-O e4 a6 e5 b5 Qb3 Nfd7 h4 c5
+- 4.Bf4 | Bf4 Bg7 e3 c5 dxc5 Qa5 Rc1 dxc4 Bxc4 O-O Nf3 Qxc5 Bb3 Nc6
+- Fianchetto | Nf3 Bg7 g3 O-O cxd5 Nxd5 Bg2 Nb6 O-O Nc6 e3 e5
+# benoni | Modern Benoni | b | d4 Nf6 c4 c5 d5 e6 | Indian defences
+idea: Black creates an imbalance on move three: a queenside majority against White's central one, with the g7 bishop behind it.
+w: Push e5 at the right moment. The knight belongs on c4.
+b: Get ...b5 in. If White never reaches e5, Black's side runs.
+- Classical | Nc3 exd5 cxd5 d6 e4 g6 Nf3 Bg7 Be2 O-O O-O Re8 Nd2 Nbd7 a4 Ne5
+- Modern Main Line, h3 and Bd3 | Nc3 exd5 cxd5 d6 e4 g6 h3 Bg7 Nf3 O-O Bd3 b5 Nxb5 Re8 O-O Nxe4 Re1 a6 Na3
+- Taimanov | Nc3 exd5 cxd5 d6 e4 g6 f4 Bg7 Bb5+ Nfd7 a4 O-O Nf3 Na6 O-O Nc7
+- Fianchetto | Nc3 exd5 cxd5 d6 Nf3 g6 g3 Bg7 Bg2 O-O O-O Re8 Nd2 a6 a4 Nbd7
+# benko | Benko Gambit | b | d4 Nf6 c4 c5 d5 b5 | Indian defences
+idea: A pawn for two open files and a bishop on g7. The compensation is positional and lasts into the endgame, which is rare for a gambit.
+w: Accept and consolidate, usually by walking the king to g2, or decline.
+b: Rooks on a8 and b8, knight to d7, and pressure that does not need to hurry.
+- Accepted, king walk | cxb5 a6 bxa6 g6 Nc3 Bxa6 e4 Bxf1 Kxf1 d6 Nf3 Bg7 g3 O-O Kg2 Nbd7
+- Fianchetto | cxb5 a6 bxa6 g6 Nc3 Bxa6 g3 d6 Bg2 Bg7 Nf3 O-O O-O Nbd7
+- Half accepted 5.e3 | cxb5 a6 e3 g6 Nc3 Bg7 a4 O-O
+- Declined | Nf3 g6 cxb5 a6 b6 d6 Nc3 Nbd7
+# catalan | Catalan Opening | w | d4 Nf6 c4 e6 g3 | Queen's pawn systems
+idea: A Queen's Gambit with the bishop on the long diagonal. White presses b7 and d5 through the whole game, and is often happy to leave the c4 pawn for a while.
+w: Recover c4 with Qc2 or Ne5, then stop ...c5.
+b: Take on c4 and play ...b5 or ...a6, or stay closed with ...c6.
+- Open, main line | d5 Bg2 Be7 Nf3 O-O O-O dxc4 Qc2 a6 Qxc4 b5 Qc2 Bb7 Bd2 Be4 Qc1
+- Open, 8.a4 | d5 Bg2 Be7 Nf3 O-O O-O dxc4 Qc2 a6 a4 Bd7 Qxc4 Bc6
+- Open, early ...dxc4 | d5 Bg2 dxc4 Nf3 a6 O-O Nc6 e3 Bd7
+- Closed | d5 Bg2 Be7 Nf3 O-O O-O Nbd7 Qc2 c6 Nbd2 b6 e4
+- With check | Bb4+ Bd2 Be7 Bg2 d5 Nf3 O-O O-O c6 Qc2 b6
+# london | London System | w | d4 d5 Bf4 | Queen's pawn systems
+idea: One set-up against almost everything: pawns on d4, e3, c3 and the bishop outside the chain. Easy to learn, which is why you must also know when to deviate.
+w: Build the pyramid, put a knight on e5, attack the kingside.
+b: Hit early with ...c5 and ...Qb6, or trade the f4 bishop with ...Bd6.
+- With ...c5 and ...Qb6 | Nf6 e3 c5 c3 Nc6 Nd2 Qb6 Qb3 c4 Qc2 g6 Ngf3 Bf5 Qc1 Bg7 Be2 O-O O-O
+- With ...Bd6 | Nf6 e3 e6 Nf3 Bd6 Bg3 O-O Bd3 c5 c3 b6 Nbd2 Bb7 Ne5
+- With ...Bf5 | Nf6 e3 Bf5 c4 e6 Qb3 Nc6 Nc3 Bb4 Nf3 O-O
+- 2...c5 at once | c5 e3 Nc6 Nf3 Nf6 Nbd2 e6 c3 Bd6 Bg3 O-O Bd3 b6
+- With ...Bf5, simple | Nf6 e3 Bf5 Nf3 e6 c4 c6 Nc3 Bd6
+# londonkid | London against ...g6 and others | w | d4 Nf6 Bf4 | Queen's pawn systems
+idea: Against a fianchetto the London changes character: White keeps the centre closed and restrains ...e5, or switches to a quick attack.
+w: Place pawns on e3 and h3 so the bishop can drop to h2, and watch for ...e5.
+b: Prepare ...e5 with ...d6 and ...Nbd7, or hit with ...c5.
+- King's Indian set-up | g6 Nf3 Bg7 e3 O-O Be2 d6 h3 c5 c3 Qb6 Qb3
+- Aggressive Nc3 | g6 Nc3 d5 e3 Bg7 h4 c5
+- Benoni reply | c5 e3 Qb6 Nc3 cxd4 exd4
+- Queen's Indian reply | e6 e3 b6 Nf3 Bb7 h3 Be7 Bd3 c5 c3 O-O O-O
+# jobava | Jobava London | w | d4 d5 Nc3 Nf6 Bf4 | Queen's pawn systems
+idea: The London with the knight on c3 instead of the pawn. White eyes b5 and c7 immediately and often castles long.
+w: Use Nb5 threats, e3, f3 or h4 ideas. Speed matters more than structure.
+b: Stop Nb5 with ...a6 or meet it calmly, then strike with ...c5.
+- 3...c5 | c5 e3 cxd4 exd4 a6 Nf3 Bg4 h3 Bxf3 Qxf3 Nc6
+- 3...e6 | e6 Nb5 Na6 e3 Be7 Nf3 O-O
+- 3...a6 | a6 e3 e6 g4 c5 g5 Nfd7
+- 3...g6 | g6 e3 Bg7 h4 h5 Nf3 O-O
+- 3...Bf5 | Bf5 f3 e6 g4 Bg6 h4 h5 g5
+# tromp | Trompowsky Attack | w | d4 Nf6 Bg5 | Queen's pawn systems
+idea: White asks a question on move two: will Black accept doubled pawns, or spend time to avoid them?
+w: Take on f6 for structure, or retreat and build a centre with f3 and e4.
+b: The active answers are ...Ne4 and ...d5.
+- 2...Ne4 | Ne4 Bf4 c5 f3 Qa5+ c3 Nf6 d5 Qb6 e4 Qxb2 Nd2 Qxc3 Bc7
+- 2...e6 | e6 e4 h6 Bxf6 Qxf6 Nf3 d6 Nc3
+- 2...d5 | d5 Bxf6 exf6 e3 Bd6 g3 c6 Bg2 f5
+- 2...c5 | c5 d5 Qb6 Nc3 Qxb2 Bd2 Qb6 e4
+# colle | Colle and Torre | w | d4 Nf6 Nf3 e6 | Queen's pawn systems
+idea: Compact development first, one central break later. In the Colle it is e4, in the Torre the bishop comes out before e3.
+w: Bd3, castle, Nbd2 and e4 when it opens lines for your better pieces.
+b: Free yourself with ...c5 and ...b6, and watch for the h7 sacrifice.
+- Colle | e3 d5 Bd3 c5 c3 Nc6 Nbd2 Bd6 O-O O-O dxc5 Bxc5 e4 Qc7
+- Colle-Zukertort | e3 d5 Bd3 c5 b3 Nc6 O-O Bd6 Bb2 O-O Nbd2
+- Torre | Bg5 c5 e3 Be7 Nbd2 d5 c3 Nc6 Bd3 b6 O-O Bb7
+- Torre with ...h6 | Bg5 h6 Bxf6 Qxf6 e4 d6 Nc3 g6 Qd2 Qe7
+# bdg | Blackmar-Diemer Gambit | w | d4 d5 e4 | Queen's pawn systems
+idea: A pawn for open lines and a clear attacking plan. Unsound against precise defence, instructive because the attack almost plays itself.
+w: f3, Bd3, castle, Qe1-h4, sacrifice on f6 or h7.
+b: Take the pawn, develop, return material if it kills the attack.
+- Bogoljubov | dxe4 Nc3 Nf6 f3 exf3 Nxf3 g6 Bc4 Bg7 O-O O-O Qe1 Nc6 Qh4 Bg4
+- Euwe | dxe4 Nc3 Nf6 f3 exf3 Nxf3 e6 Bg5 Be7 Bd3 c5
+- Teichmann | dxe4 Nc3 Nf6 f3 exf3 Nxf3 Bg4 h3 Bxf3 Qxf3 c6
+# dutch | Dutch Defense | b | d4 f5 | Queen's pawn systems
+idea: Black claims e4 with a pawn and announces kingside ambitions, at the cost of a slightly airy king.
+w: Fianchetto toward the weakened light squares, play for e4 or on the queenside.
+b: Leningrad for ...e5, Stonewall for a fixed grip on e4, Classical for flexibility.
+- Leningrad | g3 Nf6 Bg2 g6 Nf3 Bg7 O-O O-O c4 d6 Nc3 Qe8 d5 Na6 Rb1
+- Leningrad, 7...c6 | g3 Nf6 Bg2 g6 Nf3 Bg7 O-O O-O c4 d6 Nc3 c6 d5 e5 dxe6 Bxe6
+- Stonewall | g3 Nf6 Bg2 e6 Nf3 d5 O-O Bd6 c4 c6 b3 Qe7 Ne5 O-O
+- Classical | g3 Nf6 Bg2 e6 c4 Be7 Nf3 O-O O-O d6 Nc3 a5
+- Anti-Dutch 2.Nc3 | Nc3 Nf6 Bg5 d5 Bxf6 exf6 e3 Be6
+- Anti-Dutch 2.Bg5 | Bg5 g6 Nc3 Bg7 e3 Nf6
+- Staunton Gambit | e4 fxe4 Nc3 Nf6 Bg5 Nc6 d5 Ne5 Qd4 Nf7 Bxf6 exf6
+# budapest | Budapest Gambit | b | d4 Nf6 c4 e5 | Indian defences
+idea: Black offers a pawn that White can rarely keep, and gets quick development with check on b4.
+w: Return the pawn for a calm edge. Watch the d3 square.
+b: Recover e5 with the knight, bishop to b4 or c5, rook lift to a6 when possible.
+- Rubinstein | dxe5 Ng4 Bf4 Nc6 Nf3 Bb4+ Nbd2 Qe7 e3 Ngxe5 Nxe5 Nxe5 Be2 O-O O-O
+- 4.Nf3 | dxe5 Ng4 Nf3 Bc5 e3 Nc6 Be2 Ngxe5 Nxe5 Nxe5 O-O O-O Nc3
+- 4.e4 | dxe5 Ng4 e4 Nxe5 f4 Nec6 Be3 Bb4+
+- !Trap: smothered mate on d3 | dxe5 Ng4 Bf4 Nc6 Nf3 Bb4+ Nbd2 Qe7 a3 Ngxe5 axb4 Nd3#
+# english | English Opening | w | c4 | Flank openings
+idea: White fights for d5 from the side and keeps the central pawns flexible. Many roads lead back to queen's pawn openings, on White's terms.
+w: Fianchetto on g2, control d5, expand on the queenside.
+b: Take the centre with ...e5, copy with ...c5, or head to a known defence.
+- Reversed Sicilian | e5 Nc3 Nf6 Nf3 Nc6 g3 d5 cxd5 Nxd5 Bg2 Nb6 O-O Be7 d3 O-O a3 Be6
+- Four Knights, ...Bb4 | e5 Nc3 Nf6 Nf3 Nc6 g3 Bb4 Bg2 O-O O-O e4 Ng5 Bxc3 bxc3 Re8
+- Closed | e5 Nc3 Nc6 g3 g6 Bg2 Bg7 d3 d6 e4 Nge7 Nge2 O-O O-O
+- Symmetrical | c5 Nc3 Nc6 g3 g6 Bg2 Bg7 Nf3 Nf6 O-O O-O d4 cxd4 Nxd4 Nxd4 Qxd4 d6 Qd3
+- Symmetrical, ...d5 | c5 Nf3 Nf6 Nc3 d5 cxd5 Nxd5 g3 Nc6 Bg2 Nc7 O-O e5
+- Mikenas | Nf6 Nc3 e6 e4 d5 e5 d4 exf6 dxc3 bxc3 Qxf6 Nf3 e5
+- Hedgehog | c5 Nf3 Nf6 g3 b6 Bg2 Bb7 O-O e6 Nc3 Be7 d4 cxd4 Qxd4 d6
+- Agincourt | e6 Nf3 d5 g3 Nf6 Bg2 Be7 O-O O-O b3 c5 Bb2
+# reti | Reti and King's Indian Attack | w | Nf3 d5 | Flank openings
+idea: Control the centre with pieces first and pawns later. White gives no target and waits to see where Black commits.
+w: Undermine d5 with c4, or build the King's Indian Attack with d3 and e4.
+b: Take space, but keep it defended.
+- Reti, 2...d4 | c4 d4 g3 c5 Bg2 Nc6 d3 e5 O-O
+- Reti, 2...e6 | c4 e6 g3 Nf6 Bg2 Be7 O-O O-O b3 c5 Bb2 Nc6 e3
+- Reti, 2...c6 | c4 c6 b3 Nf6 g3 Bf5 Bg2 e6 O-O Be7 Bb2 O-O d3
+- King's Indian Attack | g3 Nf6 Bg2 e6 O-O Be7 d3 O-O Nbd2 c5 e4 Nc6 Re1 b5 e5 Nd7
+- King's Indian Attack, ...Bg4 | g3 Nf6 Bg2 c6 O-O Bg4 d3 Nbd7 Nbd2 e5 e4 dxe4 dxe4 Be7
+# larsen | Nimzo-Larsen Attack | w | b3 | Flank openings
+idea: The bishop takes the long diagonal at once and asks Black to prove that a big centre is an asset.
+w: Pressure e5 with Bb5, f4 or c4.
+b: Build with ...e5 and ...d5, and support it properly.
+- 1...e5 | e5 Bb2 Nc6 e3 Nf6 Bb5 Bd6 Na3 Na5 Be2 a6
+- 1...e5 2...Nc6 3...d5 | e5 Bb2 Nc6 e3 d5 Bb5 Bd6 f4 Qh4+ g3 Qe7 Nf3 Bg4
+- 1...d5 | d5 Bb2 Nf6 e3 Bf5 Nf3 e6 Be2 h6 O-O Be7
+# bird | Bird Opening | w | f4 | Flank openings
+idea: A Dutch Defense with an extra move. White wants e5 under control and a kingside attack.
+w: Choose Leningrad with g3, Stonewall with d4, or Larsen-style with b3.
+b: Fianchetto and prepare ...e5, or test White at once with From's Gambit.
+- Leningrad set-up | d5 Nf3 g6 g3 Bg7 Bg2 Nf6 O-O O-O d3 c5
+- Classical | d5 Nf3 Nf6 e3 g6 Be2 Bg7 O-O O-O d3 c5
+- From's Gambit | e5 fxe5 d6 exd6 Bxd6 Nf3 g5 d4 g4 Ne5
+# centerdanish | Centre Game and Danish Gambit | w | e4 e5 d4 exd4 | Open games
+idea: Open the centre before anything else. Either White recaptures with the queen and castles long, or throws pawns away for two raking bishops.
+w: Speed. If the attack does not arrive by move 12, the deficit remains.
+b: Develop with tempo, and give the material back with ...d5.
+- Centre Game | Qxd4 Nc6 Qe3 Nf6 Nc3 Bb4 Bd2 O-O O-O-O Re8
+- Danish, Schlechter | c3 dxc3 Bc4 cxb2 Bxb2 d5 Bxd5 Nf6 Bxf7+ Kxf7 Qxd8 Bb4+ Qd2 Bxd2+ Nxd2
+- Danish declined | c3 d5 exd5 Qxd5 cxd4 Nc6 Nf3 Bg4 Be2 Bb4+ Nc3 Bxf3 Bxf3 Qc4
+# ponziani | Ponziani Opening | w | e4 e5 Nf3 Nc6 c3 | Open games
+idea: Prepare d4 at once, at the cost of the c3 square for the knight. Old, underrated and full of small traps.
+w: Get d4 in with a full centre.
+b: Counterattack e4 immediately with ...Nf6 or ...d5.
+- 3...Nf6 | Nf6 d4 Nxe4 d5 Ne7 Nxe5 Ng6 Qd4 Qf6 Qxe4 Qxe5
+- 3...d5 | d5 Qa4 Nf6 Nxe5 Bd6 Nxc6 bxc6 d3 O-O
+# bishops | Bishop's Opening | w | e4 e5 Bc4 | Open games
+idea: An Italian without letting Black choose the Petrov or an early ...Nxe4 trick. Often it just transposes, on White's terms.
+w: Play d3 and keep the option of f4 or Nf3.
+b: ...Nf6 and ...c6 with ...d5 is the direct challenge.
+- 2...Nf6 3.d3 c6 | Nf6 d3 c6 Nf3 d5 Bb3 Bd6 exd5 cxd5 Bg5 Be6
+- 2...Nf6 3.d3 Bc5 | Nf6 d3 Bc5 Nf3 d6 c3 O-O O-O Bb6
+- 2...Nf6 3.d3 Nc6 | Nf6 d3 Nc6 Nf3 Bc5 O-O d6 c3 a6
