@@ -255,11 +255,14 @@ function route(){T={run:-1,dead:true};const [,a,b]=location.hash.split('/');
 addEventListener('hashchange',()=>{route();if(T.dead)scrollTo(0,0)});
 addEventListener('keydown',e=>{if(T.dead||/INPUT|SELECT/.test(e.target.tagName))return;if(T.mode==='study'){if(e.key==='ArrowLeft')jump(T.sans.length-1);if(e.key==='ArrowRight')nextStudy()}});
 
+const curtain=()=>{const s=$('#splash');if(!s||s.className)return;s.className='off';setTimeout(()=>s.remove(),350)};
+$('#splash').onclick=curtain;
 try{const [bk,sp]=await Promise.all([fetch('data/book.json').then(r=>{if(!r.ok)throw 0;return r.json()}),fetch('assets/pieces.svg').then(r=>r.text())]);
-  $('#sprite').innerHTML=sp;$('#mark').innerHTML=iris(.45);
+  $('#sprite').innerHTML=sp;
   N=bk.nodes;NAMES=bk.names;byHash=new Map(N.map((n,i)=>[n[0],i]));
   const firstOf={};V=bk.vars.map(([eco,name,mv],id)=>({id,eco,name,mv:mv.split(' ')}));
   V.forEach(v=>{const f=v.name.split(':')[0];if(!firstOf[f]||v.mv.length<firstOf[f])firstOf[f]=v.mv.length});V.forEach(v=>v.side=firstOf[v.name.split(':')[0]]%2?'w':'b');
   C=bk.courses.map(c=>({...c,i:walk(c.root)}));route();
+  const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;setTimeout(curtain,Math.max(0,(calm?700:2100)-performance.now()));
   if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serviceWorker.register('sw.js');
-}catch(e){console.error(e);app.innerHTML='<p class="loading">The opening book did not load. Check the connection and reload the page.</p>'}
+}catch(e){console.error(e);curtain();app.innerHTML='<p class="loading">The opening book did not load. Check the connection and reload the page.</p>'}
