@@ -156,7 +156,8 @@ function need(i,p,memo){if(memo.has(i))return memo.get(i);memo.set(i,0);const mi
   if(mine){const ms=N[i][3].filter(good);if(ms.length)v+=!mem[N[i][0]]?1:due(i)?1.6:.06;for(const m of ms)v+=.6*need(m[1],p+1,memo)/ms.length}
   else{const ms=oppMoves(i);for(const m of ms)v+=.8*need(m[1],p+1,memo)/Math.sqrt(ms.length)}
   memo.set(i,v);return v}
-function pick(i){const ms=oppMoves(i);if(!ms.length)return null;const memo=new Map(),p=T.sans.length;
+function pick(i){let ms=oppMoves(i);if(!ms.length)return null;const deep=ms.filter(m=>N[m[1]][3].some(good));if(deep.length)ms=deep; // prefer replies the book can answer
+  const memo=new Map(),p=T.sans.length;
   const w=ms.map(m=>Math.sqrt(m[2]+3*m[3])*(m[4]>LOSS_BAD?1.5:1)*(.05+need(m[1],p+1,memo))*(T.recent?.includes(m[1])?.35:1));
   let r=Math.random()*w.reduce((a,b)=>a+b,0);for(let k=0;k<ms.length;k++)if((r-=w[k])<=0)return ms[k];return ms[ms.length-1]}
 
