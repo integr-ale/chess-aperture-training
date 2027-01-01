@@ -49,8 +49,8 @@ const allDue=()=>Object.keys(mem).filter(h=>mem[h][1]<=day()&&byHash.has(h)).map
 
 function home(){refresh();
   const last=C.find(c=>c.id===load('cat.last'))||C[0], total=C.reduce((s,c)=>s+c.m,0)/C.length, d=allDue().length;
-  app.innerHTML=`<section class="hero"><div><h1>Chess Aperture Training<small>by Integrale</small></h1>
-  <p>Pick an opening, understand its idea, then answer whatever your opponent plays. The aperture opens as the moves stick.</p>
+  app.innerHTML=`<section class="hero"><div><h1>Gufomatto<small>Chess opening training by Integrale</small></h1>
+  <p>Pick an opening, understand its idea, then answer whatever your opponent plays. The iris opens as the moves stick.</p><p class="pun">Gufo matto is Italian for “crazy owl”. Scacco matto is checkmate.</p>
   <div class="acts"><a class="btn" href="#/o/${last.id}">Train the ${esc(last.name)}</a>${d?`<a class="btn ghost" href="#/review">Review ${d} due position${d>1?'s':''}</a>`:''}</div></div>
   <a class="lens" href="#/o/${last.id}" aria-label="Train the ${esc(last.name)}">${mini(fenOf(last.root),last.side)}${iris(.55+.45*last.m,true)}</a></section>
   <div class="search"><input type="search" placeholder="Search ${V.length.toLocaleString('en')} named variations" aria-label="Search openings" autocomplete="off"></div>
@@ -67,7 +67,7 @@ function home(){refresh();
       +(vs.length?`<section class="grp"><h2>${vs.length} named variation${vs.length>1?'s':''}</h2><div class="rows">${vs.slice(0,80).map(varRow).join('')}</div>${vs.length>80?'<p class="mute">Showing the first 80. Add a word to narrow it down.</p>':''}</section>`:'')
       ||'<p class="grp mute">No opening matches. Try a name, an ECO code such as B90, or moves such as 1. e4 c5.</p>'};
   inp.oninput=draw;draw();
-  $('#ex').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({app:'chess-aperture-training',mem})],{type:'application/json'}));a.download='chess-aperture-progress.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)};
+  $('#ex').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({app:'chess-aperture-training',mem})],{type:'application/json'}));a.download='gufomatto-progress.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)};
   $('#im').onclick=()=>$('#fi').click();
   $('#fi').onchange=async e=>{try{const j=JSON.parse(await e.target.files[0].text());if(j.app!=='chess-aperture-training'||typeof j.mem!=='object')throw 0;
     for(const h in j.mem){const r=j.mem[h];if(Array.isArray(r)&&r.length===4&&r.every(Number.isFinite)&&(!mem[h]||r[2]>=mem[h][2]))mem[h]=r}save('cat.mem',mem);home()}catch{alert('That file is not a progress backup from this site.')}}}

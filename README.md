@@ -1,4 +1,6 @@
-# Chess Aperture Training by Integrale
+# Gufomatto
+
+Chess opening training by Integrale. *Gufo matto* is Italian for "crazy owl", and *scacco matto* is checkmate.
 
 Choose a chess opening, learn its idea, drill it against varied replies, then play on against Stockfish.
 
